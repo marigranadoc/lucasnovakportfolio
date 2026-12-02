@@ -264,16 +264,35 @@
         });
       }
     }
-    document.querySelector('#site-language').value = locale;
+    document.querySelector('#language-code').textContent = locale === 'pt-BR' ? 'PT-BR' : 'EN-US';
+    document.querySelector('#language-flag').setAttribute('src', locale === 'pt-BR' ? 'assets/flag-br.svg' : 'assets/flag-us.svg');
+    document.querySelectorAll('[data-language]').forEach(button => {
+      button.setAttribute('aria-pressed', String(button.dataset.language === locale));
+    });
     document.dispatchEvent(new CustomEvent('portfolio:languagechange', { detail: { locale } }));
   }
 
   window.portfolioI18n = Object.freeze({ t, get locale() { return locale; } });
-  document.querySelector('#site-language').addEventListener('change', event => {
-    if (!supported(event.target.value)) return;
-    manualChoice = true;
-    try { localStorage.setItem(storageKey, event.target.value); } catch {}
-    applyLocale(event.target.value);
+  const languageMenu = document.querySelector('#site-language');
+  document.querySelectorAll('[data-language]').forEach(button => {
+    button.addEventListener('click', () => {
+      const nextLocale = button.dataset.language;
+      if (!supported(nextLocale)) return;
+      manualChoice = true;
+      try { localStorage.setItem(storageKey, nextLocale); } catch {}
+      applyLocale(nextLocale);
+      languageMenu.open = false;
+      languageMenu.querySelector('summary').focus();
+    });
+  });
+  document.addEventListener('click', event => {
+    if (languageMenu.open && !languageMenu.contains(event.target)) languageMenu.open = false;
+  });
+  document.addEventListener('keydown', event => {
+    if (event.key === 'Escape' && languageMenu.open) {
+      languageMenu.open = false;
+      languageMenu.querySelector('summary').focus();
+    }
   });
   applyLocale(locale);
 
