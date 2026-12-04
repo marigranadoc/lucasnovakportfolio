@@ -26,7 +26,7 @@
     "portfolioEyebrow": "UGC EM FORMATO VERTICAL",
     "portfolioTitle": "Feito para<br><em>parar o scroll.</em>",
     "portfolioIntro": "Demonstrações, experiências e histórias que aproximam o seu produto de quem vai usá-lo.",
-    "portfolioCount": "Portfólio UGC · 4 vídeos",
+    "portfolioCount": "Portfólio UGC · 5 vídeos",
     "previousVideos": "Ver vídeos anteriores",
     "nextVideos": "Ver próximos vídeos",
     "videoPortfolio": "Portfólio de vídeos UGC",
@@ -115,7 +115,12 @@
     "messageFormat": "Formato",
     "undecided": "A definir",
     "requiredField": "Preencha este campo.",
-    "requiredSelect": "Selecione um formato."
+    "requiredSelect": "Selecione um formato.",
+    "videoEnglish": "Vídeo em inglês",
+    "videoTitle4": "Trading & FOMO",
+    "videoLabel4": "Trading & FOMO — vídeo UGC em inglês de Lucas Novak",
+    "playVideo4": "Reproduzir Trading & FOMO em inglês",
+    "videoDescription4": "Storytelling sobre trading e decisões. <span class=\"video-duration\">00:40</span>"
   },
   "en-US": {
     "skip": "Skip to content",
@@ -142,7 +147,7 @@
     "portfolioEyebrow": "VERTICAL UGC",
     "portfolioTitle": "Made to<br><em>stop the scroll.</em>",
     "portfolioIntro": "Demos, experiences, and stories that connect your product with the people who use it.",
-    "portfolioCount": "UGC Portfolio · 4 videos",
+    "portfolioCount": "UGC Portfolio · 5 videos",
     "previousVideos": "Previous videos",
     "nextVideos": "Next videos",
     "videoPortfolio": "UGC video portfolio",
@@ -231,7 +236,12 @@
     "messageFormat": "Format",
     "undecided": "To be determined",
     "requiredField": "Please fill out this field.",
-    "requiredSelect": "Please select a format."
+    "requiredSelect": "Please select a format.",
+    "videoEnglish": "Video in English",
+    "videoTitle4": "Trading & FOMO",
+    "videoLabel4": "Trading & FOMO — English-language UGC video by Lucas Novak",
+    "playVideo4": "Play Trading & FOMO in English",
+    "videoDescription4": "Storytelling about trading and decisions. <span class=\"video-duration\">00:40</span>"
   }
 };
   const storageKey = 'lucas-novak-language';

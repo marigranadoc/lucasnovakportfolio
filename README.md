@@ -5,7 +5,8 @@ Portfólio responsivo em HTML, CSS e JavaScript, com duas fotos fornecidas por L
 ## Conteúdo
 
 - Hero com retrato em luz neon.
-- Quatro vídeos UGC verticais 9:16, com capas e reprodução sob demanda.
+- Cinco vídeos UGC verticais 9:16, com capas e reprodução sob demanda.
+- O vídeo Trading & FOMO tem identificação de áudio em inglês e bandeira dos EUA.
 - Apresentação, formatos de trabalho e diferenciais.
 - Depoimentos preservados no template inativo `depoimentos-salvos`, sem aparecer na página nem na navegação.
 - Formulário que prepara e copia uma mensagem de contato; não envia dados a um servidor.
@@ -13,7 +14,7 @@ Portfólio responsivo em HTML, CSS e JavaScript, com duas fotos fornecidas por L
 
 Na primeira visita, acessos do Brasil recebem português e os demais países recebem inglês americano. A função `/api/locale` usa o país informado pela Vercel, sem solicitar GPS nem salvar endereços IP. Quando o país não estiver disponível, o idioma do navegador define a alternativa (português ou inglês). A escolha manual sempre tem prioridade.
 
-Os quatro vídeos fornecidos pelo autor foram preparados em H.264/AAC, mantendo enquadramento, duração e áudio. Os arquivos originais permanecem fora deste repositório. Não há reprodução automática.
+Os cinco vídeos fornecidos pelo autor foram preparados em H.264/AAC, mantendo enquadramento, duração e áudio. Os arquivos originais permanecem fora deste repositório. Não há reprodução automática.
 
 Para reativar depoimentos, mova a seção de dentro do template `depoimentos-salvos` para o fluxo da página, adicione os vídeos reais e restaure o link `#feedbacks` no menu.
 
