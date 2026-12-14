@@ -26,7 +26,7 @@
     "portfolioEyebrow": "UGC EM FORMATO VERTICAL",
     "portfolioTitle": "Feito para<br><em>parar o scroll.</em>",
     "portfolioIntro": "Demonstrações, experiências e histórias que aproximam o seu produto de quem vai usá-lo.",
-    "portfolioCount": "Portfólio UGC · 5 vídeos",
+    "portfolioCount": "Portfólio UGC · 7 vídeos",
     "previousVideos": "Ver vídeos anteriores",
     "nextVideos": "Ver próximos vídeos",
     "videoPortfolio": "Portfólio de vídeos UGC",
@@ -48,7 +48,7 @@
     "videoDescription3": "Ferramentas criativas na prática. <span class=\"video-duration\">00:46</span>",
     "videoFallback": "Seu navegador não conseguiu reproduzir este vídeo.",
     "openVideo": "Abrir vídeo",
-    "aboutPortrait": "Retrato de Lucas Novak em fundo azul",
+    "aboutPortrait": "Retrato de Lucas Novak com boné preto",
     "aboutEyebrow": "A MENTE CRIATIVA POR TRÁS DO CONTEÚDO",
     "aboutTitle": "Prazer,<br>sou Lucas Novak<em>.</em>",
     "aboutBackground": "Comecei no design em 2019. Entre identidades, campanhas e lançamentos, entendi que criar é fazer as pessoas se conectarem às ideias.",
@@ -120,7 +120,15 @@
     "videoTitle4": "Trading & FOMO",
     "videoLabel4": "Trading & FOMO — vídeo UGC em inglês de Lucas Novak",
     "playVideo4": "Reproduzir Trading & FOMO em inglês",
-    "videoDescription4": "Storytelling sobre trading e decisões. <span class=\"video-duration\">00:40</span>"
+    "videoDescription4": "Storytelling sobre trading e decisões. <span class=\"video-duration\">00:40</span>",
+    "videoTitle5": "Vembit + Claude",
+    "videoLabel5": "Vembit + Claude — vídeo UGC de Lucas Novak",
+    "playVideo5": "Reproduzir Vembit + Claude",
+    "videoDescription5": "Como conectar a Vembit ao Claude. <span class=\"video-duration\">00:22</span>",
+    "videoTitle6": "Picsart + ChatGPT",
+    "videoLabel6": "Picsart + ChatGPT — vídeo UGC de Lucas Novak",
+    "playVideo6": "Reproduzir Picsart + ChatGPT",
+    "videoDescription6": "Criação de animações infantis com IA. <span class=\"video-duration\">00:45</span>"
   },
   "en-US": {
     "skip": "Skip to content",
@@ -147,7 +155,7 @@
     "portfolioEyebrow": "VERTICAL UGC",
     "portfolioTitle": "Made to<br><em>stop the scroll.</em>",
     "portfolioIntro": "Demos, experiences, and stories that connect your product with the people who use it.",
-    "portfolioCount": "UGC Portfolio · 5 videos",
+    "portfolioCount": "UGC Portfolio · 7 videos",
     "previousVideos": "Previous videos",
     "nextVideos": "Next videos",
     "videoPortfolio": "UGC video portfolio",
@@ -169,7 +177,7 @@
     "videoDescription3": "Creative tools in action. <span class=\"video-duration\">00:46</span>",
     "videoFallback": "Your browser couldn't play this video.",
     "openVideo": "Open video",
-    "aboutPortrait": "Portrait of Lucas Novak against a blue background",
+    "aboutPortrait": "Portrait of Lucas Novak wearing a black cap",
     "aboutEyebrow": "THE CREATIVE MIND BEHIND THE CONTENT",
     "aboutTitle": "Hi,<br>I'm Lucas Novak<em>.</em>",
     "aboutBackground": "I started in design in 2019. Working on brand identities, campaigns, and launches taught me that creating means helping people connect with ideas.",
@@ -241,7 +249,15 @@
     "videoTitle4": "Trading & FOMO",
     "videoLabel4": "Trading & FOMO — English-language UGC video by Lucas Novak",
     "playVideo4": "Play Trading & FOMO in English",
-    "videoDescription4": "Storytelling about trading and decisions. <span class=\"video-duration\">00:40</span>"
+    "videoDescription4": "Storytelling about trading and decisions. <span class=\"video-duration\">00:40</span>",
+    "videoTitle5": "Vembit + Claude",
+    "videoLabel5": "Vembit + Claude — UGC video by Lucas Novak",
+    "playVideo5": "Play Vembit + Claude",
+    "videoDescription5": "How to connect Vembit to Claude. <span class=\"video-duration\">00:22</span>",
+    "videoTitle6": "Picsart + ChatGPT",
+    "videoLabel6": "Picsart + ChatGPT — UGC video by Lucas Novak",
+    "playVideo6": "Play Picsart + ChatGPT",
+    "videoDescription6": "Creating animated videos for kids with AI. <span class=\"video-duration\">00:45</span>"
   }
 };
   const storageKey = 'lucas-novak-language';
